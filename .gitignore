@@ -1,0 +1,10 @@
+# Test files
+test_*.pdf
+
+# Local artifacts
+merged_output.pdf
+run.bat
+
+# IDE / system
+__pycache__/
+*.pyc
